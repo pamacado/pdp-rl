@@ -2,7 +2,7 @@
 
 I decompiled an old Android match-3 style game and translated one of its game modes to python with the help of LLMs. I then used reinforcement learning on it to see if it could beat my score. It didn't.
 
-# Pixel Defenders Puzzle: RL Engine & Emulator
+# Pixel Defenders Puzzle, RL and emulator
 
 This repository contains a functional Python port of the Endless Mode from the mobile game Pixel Defenders Puzzle, alongside a custom Gymnasium environment designed to train Reinforcement Learning agents to play the game using Proximal Policy Optimization (PPO).
 
